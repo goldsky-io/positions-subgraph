@@ -12,7 +12,7 @@ type NetUserBalance @entity {
   balance: BigInt! # balance
 }
 
-type TokenIdCondition @entity {
+type TokenIdCondition @entity(immutable: true) {
   id: String! # tokenId
   condition: Condition! # conditionId
   complement: String! # complementary tokenId
